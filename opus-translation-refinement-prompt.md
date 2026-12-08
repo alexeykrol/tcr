@@ -5,7 +5,7 @@
 **Book:** Theory of Castes and Roles (Теория Каст и Ролей)
 **Genre:** Non-fiction, motivation, personal development, social philosophy
 **Original Language:** Russian
-**Target Language:** American English
+**Target Language:** American Englishe
 **Author:** Alexey Krol
 
 ## Background
